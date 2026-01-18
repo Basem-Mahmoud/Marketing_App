@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limitless Sleep Aid Gummies - Support Your Healthy Sleep Cycle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a1628 0%, #0d2137 50%, #0f2847 100%);
+            min-height: 100vh;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Floating stars animation */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .star {
+            position: absolute;
+            background: #4dd0e1;
+            border-radius: 50%;
+            animation: twinkle 3s infinite ease-in-out;
+        }
+
+        .star-shape {
+            position: absolute;
+            font-size: 20px;
+            animation: float 6s infinite ease-in-out;
+            opacity: 0.3;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .brand-name {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #4dd0e1;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #4dd0e1, #26c6da, #00bcd4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #80deea;
+            font-weight: 300;
+        }
+
+        .product-hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .product-image {
+            max-width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(77, 208, 225, 0.3);
+        }
+
+        .hero-text {
+            max-width: 500px;
+            text-align: left;
+        }
+
+        .hero-text h2 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            color: #b2ebf2;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .hero-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .feature-tag {
+            background: rgba(77, 208, 225, 0.2);
+            border: 1px solid rgba(77, 208, 225, 0.4);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #4dd0e1;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 30px 0;
+        }
+
+        nav a {
+            color: #80deea;
+            text-decoration: none;
+            padding: 10px 25px;
+            border: 1px solid rgba(77, 208, 225, 0.3);
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background: rgba(77, 208, 225, 0.2);
+            border-color: #4dd0e1;
+        }
+
+        /* Sections */
+        section {
+            margin: 60px 0;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(77, 208, 225, 0.1);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+            color: #e0f7fa;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #80deea;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        /* QR Codes Grid */
+        .qr-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .qr-card {
+            background: linear-gradient(145deg, rgba(77, 208, 225, 0.1), rgba(0, 188, 212, 0.1));
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(77, 208, 225, 0.2);
+        }
+
+        .qr-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(77, 208, 225, 0.2);
+        }
+
+        .qr-card h3 {
+            margin-bottom: 15px;
+            color: #e0f7fa;
+            font-size: 1.3rem;
+        }
+
+        .qr-card p {
+            color: #80deea;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .qr-code {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .qr-code img {
+            display: block;
+            width: 150px;
+            height: 150px;
+        }
+
+        .platform-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .spotify { background: #1DB954; }
+        .youtube { background: #FF0000; }
+        .apple { background: linear-gradient(90deg, #fc3c44, #fc9c54); }
+        .nature { background: #22c55e; }
+
+        /* Sleep Tips */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .tip-card {
+            background: rgba(77, 208, 225, 0.08);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid #4dd0e1;
+        }
+
+        .tip-card .tip-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .tip-card h4 {
+            color: #e0f7fa;
+            margin-bottom: 10px;
+        }
+
+        .tip-card p {
+            color: #80deea;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Breathing Exercise */
+        .breathing-container {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .breathing-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #4dd0e1, #00bcd4);
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            box-shadow: 0 0 60px rgba(77, 208, 225, 0.4);
+            transition: transform 4s ease-in-out;
+            color: #0a1628;
+        }
+
+        .breathing-circle.inhale {
+            transform: scale(1.3);
+        }
+
+        .breathing-circle.exhale {
+            transform: scale(1);
+        }
+
+        .breathing-controls {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #4dd0e1, #00bcd4);
+            color: #0a1628;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(77, 208, 225, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #4dd0e1;
+            border: 2px solid #4dd0e1;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(77, 208, 225, 0.2);
+        }
+
+        /* Product Benefits */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            text-align: center;
+        }
+
+        .benefit-card {
+            padding: 30px 20px;
+            background: rgba(77, 208, 225, 0.05);
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .benefit-card h4 {
+            color: #e0f7fa;
+            margin-bottom: 10px;
+        }
+
+        .benefit-card p {
+            color: #80deea;
+            font-size: 0.9rem;
+        }
+
+        /* Ingredients Section */
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .ingredient-card {
+            background: linear-gradient(145deg, rgba(77, 208, 225, 0.15), rgba(0, 188, 212, 0.05));
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid rgba(77, 208, 225, 0.2);
+        }
+
+        .ingredient-icon {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+
+        .ingredient-card h3 {
+            color: #4dd0e1;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .ingredient-card p {
+            color: #b2ebf2;
+            line-height: 1.7;
+        }
+
+        /* 8 Hours Badge */
+        .hours-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(90deg, #4dd0e1, #00bcd4);
+            color: #0a1628;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .hours-badge .zzz {
+            font-size: 1.5rem;
+        }
+
+        /* Dual Technology */
+        .dual-section {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .dual-badge {
+            display: inline-block;
+            background: #e91e63;
+            color: white;
+            padding: 10px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .dual-features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .dual-feature {
+            text-align: center;
+            max-width: 250px;
+        }
+
+        .dual-feature h4 {
+            color: #4dd0e1;
+            margin: 15px 0 10px;
+        }
+
+        .dual-feature p {
+            color: #80deea;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #546e7a;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .footer-brand {
+            color: #4dd0e1;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 25px;
+                margin: 40px 0;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            nav {
+                gap: 10px;
+            }
+
+            nav a {
+                padding: 8px 18px;
+                font-size: 0.9rem;
+            }
+
+            .hero-text {
+                text-align: center;
+            }
+
+            .product-image {
+                max-width: 250px;
+            }
+        }
+
+        /* RTL Support for Arabic */
+        .arabic {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+            direction: rtl;
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Stars Background -->
+    <div class="stars" id="stars"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <p class="brand-name">Limitless Naturals</p>
+            <h1 class="logo">LIMITLESS</h1>
+            <p class="tagline">Sleep Aid Gummies</p>
+
+            <div class="product-hero">
+                <img src="image.jpeg" alt="Limitless Sleep Aid Gummies" class="product-image">
+                <div class="hero-text">
+                    <h2>Support Your Healthy Sleep Cycle</h2>
+                    <p>Experience the power of our Dual formula with Bi-Layer Gummy Technology. Natural extracts combined with Magnesium & Ashwagandha for extended release support throughout the night.</p>
+                    <div class="hours-badge">
+                        <span class="zzz">Z<sup>zz</sup></span>
+                        <span>8 HRS Extended Release</span>
+                    </div>
+                    <div class="hero-features">
+                        <span class="feature-tag">Natural Extracts</span>
+                        <span class="feature-tag">Melatonin</span>
+                        <span class="feature-tag">Magnesium</span>
+                        <span class="feature-tag">Ashwagandha</span>
+                        <span class="feature-tag">60 Gummies</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="#music">Sleep Music</a>
+            <a href="#breathing">Breathing</a>
+            <a href="#ingredients">Ingredients</a>
+            <a href="#tips">Sleep Tips</a>
+            <a href="#benefits">Benefits</a>
+        </nav>
+
+        <!-- Sleep Music QR Codes Section -->
+        <section id="music">
+            <h2 class="section-title">🎵 Sleep Music Playlists</h2>
+            <p class="section-subtitle">Scan the QR codes to access curated playlists designed to help you drift into peaceful sleep</p>
+
+            <div class="qr-grid">
+                <div class="qr-card">
+                    <h3>Deep Sleep Sounds</h3>
+                    <p>8 hours of ambient music for deep, restful sleep</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://open.spotify.com/playlist/37i9dQZF1DWZd79rJ6a7lp" alt="Spotify Sleep Playlist QR">
+                    </div>
+                    <span class="platform-badge spotify">Spotify</span>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Relaxing Piano</h3>
+                    <p>Gentle piano melodies to calm your mind</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.youtube.com/playlist?list=PLMIbmfP_9vb8BCxRoraJpoo4q1yMFg4CE" alt="YouTube Piano QR">
+                    </div>
+                    <span class="platform-badge youtube">YouTube</span>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Rain & Thunder</h3>
+                    <p>Natural storm sounds for peaceful slumber</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://open.spotify.com/playlist/37i9dQZF1DX8Uebhn9wzrS" alt="Rain Sounds QR">
+                    </div>
+                    <span class="platform-badge spotify">Spotify</span>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Sleep Meditation</h3>
+                    <p>Guided meditation for a tranquil night</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.youtube.com/watch?v=aEqlQvczMJQ" alt="Meditation QR">
+                    </div>
+                    <span class="platform-badge youtube">YouTube</span>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Ocean Waves</h3>
+                    <p>Soothing ocean sounds all night long</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://open.spotify.com/playlist/37i9dQZF1DX4aYNO8X5RpR" alt="Ocean Waves QR">
+                    </div>
+                    <span class="platform-badge nature">Nature</span>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Lo-Fi Sleep</h3>
+                    <p>Chill beats to help you unwind</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.youtube.com/watch?v=jfKfPfyJRdk" alt="Lo-Fi QR">
+                    </div>
+                    <span class="platform-badge youtube">YouTube</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breathing Exercise Section -->
+        <section id="breathing">
+            <h2 class="section-title">🫁 4-7-8 Breathing Exercise</h2>
+            <p class="section-subtitle">This scientifically-backed technique helps activate your parasympathetic nervous system</p>
+
+            <div class="breathing-container">
+                <div class="breathing-circle" id="breathingCircle">
+                    <span id="breathingText">Press Start</span>
+                </div>
+                <div class="breathing-controls">
+                    <button class="btn btn-primary" id="startBreathing">Start Exercise</button>
+                    <button class="btn btn-secondary" id="stopBreathing">Stop</button>
+                </div>
+                <p style="margin-top: 20px; color: #80deea;">
+                    Inhale for 4 seconds → Hold for 7 seconds → Exhale for 8 seconds
+                </p>
+            </div>
+        </section>
+
+        <!-- Ingredients Section -->
+        <section id="ingredients">
+            <h2 class="section-title">🧪 Powerful Natural Ingredients</h2>
+            <p class="section-subtitle">Our Dual formula combines the best of nature and science</p>
+
+            <div class="dual-section">
+                <span class="dual-badge">Dual</span>
+                <p style="color: #b2ebf2; max-width: 600px; margin: 0 auto;">Bi-Layer Gummy Technology for absorbed action and extended release throughout the night</p>
+            </div>
+
+            <div class="ingredients-grid" style="margin-top: 40px;">
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🌙</div>
+                    <h3>Melatonin</h3>
+                    <p>The natural sleep hormone that regulates your circadian rhythm and signals your body when it's time to sleep.</p>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">⚡</div>
+                    <h3>Magnesium</h3>
+                    <p>Essential mineral that helps relax muscles, calm the nervous system, and prepare your body for restful sleep.</p>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🌿</div>
+                    <h3>Ashwagandha</h3>
+                    <p>Ancient adaptogenic herb that reduces stress and anxiety, promoting a calm state perfect for sleep.</p>
+                </div>
+            </div>
+
+            <div class="dual-features">
+                <div class="dual-feature">
+                    <div style="font-size: 3rem;">🔄</div>
+                    <h4>Absorbed Action</h4>
+                    <p>Quick-acting layer helps you fall asleep faster</p>
+                </div>
+                <div class="dual-feature">
+                    <div style="font-size: 3rem;">⏱️</div>
+                    <h4>Extended Release</h4>
+                    <p>Sustained release layer keeps you asleep through the night</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sleep Tips Section -->
+        <section id="tips">
+            <h2 class="section-title">💤 Sleep Better Tonight</h2>
+            <p class="section-subtitle">Expert tips to improve your sleep quality</p>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">🌡️</div>
+                    <h4>Cool Your Room</h4>
+                    <p>Keep your bedroom between 60-67°F (15-19°C) for optimal sleep temperature.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📱</div>
+                    <h4>Digital Detox</h4>
+                    <p>Put away screens 1 hour before bed. Blue light disrupts melatonin production.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⏰</div>
+                    <h4>Consistent Schedule</h4>
+                    <p>Go to bed and wake up at the same time every day, even on weekends.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">☕</div>
+                    <h4>Limit Caffeine</h4>
+                    <p>Avoid caffeine at least 6 hours before bedtime for better sleep quality.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🛁</div>
+                    <h4>Warm Bath</h4>
+                    <p>A warm bath 1-2 hours before bed helps lower your core body temperature.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⭐</div>
+                    <h4>Take Your Gummy</h4>
+                    <p>Take Limitless Sleep Aid Gummies 30 minutes before bed for optimal support.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Benefits Section -->
+        <section id="benefits">
+            <h2 class="section-title">✨ Why Limitless Sleep Aid Gummies?</h2>
+            <p class="section-subtitle">Natural, effective, and delicious sleep support</p>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌿</div>
+                    <h4>Natural Extracts</h4>
+                    <p>Made with premium natural ingredients you can trust</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">😴</div>
+                    <h4>Fall Asleep Faster</h4>
+                    <p>Absorbed action helps you drift off quickly</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌙</div>
+                    <h4>8 Hours Support</h4>
+                    <p>Extended release formula works through the night</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⭐</div>
+                    <h4>Star-Shaped Gummies</h4>
+                    <p>Fun, delicious gummies you'll look forward to</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔬</div>
+                    <h4>Bi-Layer Technology</h4>
+                    <p>Advanced dual-action formula for better results</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Wake Refreshed</h4>
+                    <p>No morning grogginess, just natural rest</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p class="footer-brand">⭐ LIMITLESS NATURALS</p>
+            <p>Dietary Supplement - 60 Gummies</p>
+            <p style="margin-top: 15px; font-size: 0.8rem;">*These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+            <p style="margin-top: 20px;">© 2026 Limitless Naturals. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Create animated stars (including star shapes to match the gummy)
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const starCount = 80;
+
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+
+                // Mix of dots and star shapes
+                if (Math.random() > 0.7) {
+                    star.className = 'star-shape';
+                    star.innerHTML = '⭐';
+                    star.style.left = Math.random() * 100 + '%';
+                    star.style.top = Math.random() * 100 + '%';
+                    star.style.animationDelay = Math.random() * 6 + 's';
+                    star.style.fontSize = (Math.random() * 15 + 10) + 'px';
+                } else {
+                    star.className = 'star';
+                    star.style.left = Math.random() * 100 + '%';
+                    star.style.top = Math.random() * 100 + '%';
+                    star.style.width = Math.random() * 3 + 1 + 'px';
+                    star.style.height = star.style.width;
+                    star.style.animationDelay = Math.random() * 3 + 's';
+                    star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                }
+
+                starsContainer.appendChild(star);
+            }
+        }
+
+        createStars();
+
+        // Breathing Exercise
+        const breathingCircle = document.getElementById('breathingCircle');
+        const breathingText = document.getElementById('breathingText');
+        const startBtn = document.getElementById('startBreathing');
+        const stopBtn = document.getElementById('stopBreathing');
+
+        let breathingInterval;
+        let isBreathing = false;
+
+        function runBreathingCycle() {
+            // Inhale - 4 seconds
+            breathingCircle.classList.remove('exhale');
+            breathingCircle.classList.add('inhale');
+            breathingText.textContent = 'Breathe In';
+
+            setTimeout(() => {
+                if (!isBreathing) return;
+                // Hold - 7 seconds
+                breathingText.textContent = 'Hold';
+
+                setTimeout(() => {
+                    if (!isBreathing) return;
+                    // Exhale - 8 seconds
+                    breathingCircle.classList.remove('inhale');
+                    breathingCircle.classList.add('exhale');
+                    breathingText.textContent = 'Breathe Out';
+                }, 7000);
+            }, 4000);
+        }
+
+        startBtn.addEventListener('click', () => {
+            if (isBreathing) return;
+            isBreathing = true;
+            runBreathingCycle();
+            breathingInterval = setInterval(runBreathingCycle, 19000); // 4 + 7 + 8 = 19 seconds
+        });
+
+        stopBtn.addEventListener('click', () => {
+            isBreathing = false;
+            clearInterval(breathingInterval);
+            breathingCircle.classList.remove('inhale', 'exhale');
+            breathingText.textContent = 'Press Start';
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
